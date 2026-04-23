@@ -32,7 +32,7 @@ python student_performance.py
 Hours studied
 Attendance percentage
 
--The model will predict and display the marks
+- The model will predict and display the marks
 
 ## Output
 - The model first shows sample predictions to demonstrate accuracy.
